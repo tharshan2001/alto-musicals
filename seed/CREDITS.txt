@@ -1,0 +1,3 @@
+hero.webp  CC0  https://commons.wikimedia.org/wiki/File:Acoustic_guitar_player_in_pale_light_(Unsplash).jpg
+keys.webp  CC0  https://commons.wikimedia.org/wiki/File:Yamaha_piano_(Unsplash).jpg
+violin.webp  CC0  https://commons.wikimedia.org/wiki/File:Violin_strings_in_close-up_(Unsplash).jpg
