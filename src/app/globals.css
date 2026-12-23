@@ -92,14 +92,19 @@ header.site{position:sticky;top:0;z-index:10;background:var(--canvas);border-bot
 .tier>p{margin-bottom:20px;font-size:14px}
 .tier-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;width:100%;margin-top:auto;padding-top:16px;border-top:1px solid var(--hairline);color:var(--ink)}
 
-.visit{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
-.visit h1{font-size:36px;letter-spacing:-.9px}.visit h1,.visit h2{margin-bottom:8px}
-.map{grid-column:1/-1;width:100%;height:380px;border:1px solid var(--hairline);border-radius:16px;background:var(--canvas)}
-.info-card{background:var(--canvas);border:1px solid var(--hairline);border-radius:16px;padding:24px;margin:24px 0 16px}
-.info-card dt{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--ash)}
-.info-card dd{color:var(--ink);font-weight:600;font-size:14px;margin-bottom:16px;overflow-wrap:anywhere}.info-card dd:last-child{margin-bottom:0}
-.callback.form{max-width:none;background:var(--canvas);border:1px solid var(--hairline);border-radius:16px;padding:32px;box-shadow:var(--shadow)}
-.callback.form h3{margin:0}
+#visit h1{font-size:36px;letter-spacing:-.9px}
+.place{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px}
+.place-intro{white-space:pre-line;margin-top:12px;max-width:34em}
+.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:32px 0;padding-top:24px;border-top:1px solid var(--hairline)}
+.details dt{font-size:13px;color:var(--mute);margin-bottom:6px}
+.details dd{color:var(--ink);font-weight:600;overflow-wrap:anywhere}
+.details a:hover{color:var(--primary)}
+.hours{white-space:pre-line}
+.map{width:100%;height:100%;min-height:400px;border:1px solid var(--hairline);border-radius:16px;display:block;background:var(--card)}
+.callback.form{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;align-content:start;max-width:none;margin-top:64px;padding-top:48px;border-top:1px solid var(--hairline)}
+.callback.form>*{grid-column:2}
+.callback.form>div:first-child{grid-column:1;grid-row:1/span 4}
+.callback.form h3{margin:0 0 6px;font-size:24px}
 .hp{position:absolute;left:-9999px;width:1px}
 
 .shop{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding-top:32px;align-items:start}
@@ -170,7 +175,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 .saved{align-self:flex-start;background:var(--ok-pale);color:var(--ok);border-radius:9999px;padding:6px 12px;font-size:12px;font-weight:700}
 .login{max-width:400px;margin:64px auto;padding:0 24px}
 
-@media(max-width:1024px){h1{font-size:48px}.hero,.visit{grid-template-columns:minmax(0,1fr);gap:32px}.bar nav{gap:20px}}
+@media(max-width:1024px){h1{font-size:48px}.hero,.place{grid-template-columns:minmax(0,1fr);gap:32px}.bar nav{gap:20px}}
 @media(max-width:768px){
 .wrap{padding:0 16px}
 .desk,.bar nav.desk{display:none}
@@ -179,10 +184,11 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 .menu summary::-webkit-details-marker{display:none}
 .menu ul{position:absolute;left:0;right:0;top:68px;max-height:calc(100vh - 68px);overflow:auto;background:var(--canvas);border-bottom:1px solid var(--hairline);padding:8px 16px}
 .menu li a{display:block;padding:12px 0}
-h1,.info h1{font-size:36px;letter-spacing:-1px}h2,.visit h1{font-size:28px}
+h1,.info h1{font-size:36px;letter-spacing:-1px}h2,#visit h1{font-size:28px}
 .detail,.shop{grid-template-columns:minmax(0,1fr);gap:24px}
 .band{padding:48px 0}.hero-band{padding:28px 0 48px}
-.tier,.callback.form{padding:20px}
+.tier{padding:20px}
+.details{grid-template-columns:minmax(0,1fr)}.callback.form{grid-template-columns:minmax(0,1fr);margin-top:40px;padding-top:32px}.callback.form>*,.callback.form>div:first-child{grid-column:1;grid-row:auto}
 .gallery{grid-template-rows:240px 130px;gap:10px}.gallery.n1{grid-template-rows:300px}
 .shop{padding-top:16px}.filters{flex-direction:row;overflow-x:auto;white-space:nowrap}.filters .chip{flex:none}
 .shop .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -190,5 +196,5 @@ h1,.info h1{font-size:36px;letter-spacing:-1px}h2,.visit h1{font-size:28px}
 .detail-image{padding:16px}
 }
 @media(max-width:480px){.row{grid-template-columns:1fr}.hide-sm{display:none}.shop .card .btn,.shop .card .add{font-size:13px;padding:0 8px}}
-@media(max-width:768px){.map{height:280px}}
+@media(max-width:768px){.map{height:280px;min-height:0}}
 .hero h1 em{display:block}
