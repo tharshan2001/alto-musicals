@@ -31,6 +31,11 @@ header.site{position:sticky;top:0;z-index:10;background:var(--canvas);border-bot
 .btn:hover{background:var(--secondary-pressed)}
 .btn.red{background:var(--primary);border-color:var(--primary);color:#fff}.btn.red:hover{background:var(--primary-pressed)}
 .btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}.btn.dark:hover{background:#374151}
+.btn svg{margin-right:8px;flex:none}
+.add{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid var(--primary);border-radius:9999px;background:var(--primary);color:#fff;font:600 14px/1 var(--font-inter),sans-serif;white-space:nowrap;cursor:pointer;transition:background-color .15s,transform .1s}
+.add:hover{background:var(--primary-pressed)}.add:active{transform:scale(.96)}
+.add.added{background:var(--soft);color:var(--primary-pressed)}.add.added:hover{background:#fee2e2}
+.add svg{flex:none}
 .btn.big{min-height:52px;padding:12px 24px;font-size:16px}
 .btn.ghost{background:none;border-color:transparent}
 .btn:disabled{background:var(--card);border-color:var(--hairline);color:var(--ash)}
@@ -181,9 +186,9 @@ h1,.info h1{font-size:36px;letter-spacing:-1px}h2,.visit h1{font-size:28px}
 .gallery{grid-template-rows:240px 130px;gap:10px}.gallery.n1{grid-template-rows:300px}
 .shop{padding-top:16px}.filters{flex-direction:row;overflow-x:auto;white-space:nowrap}.filters .chip{flex:none}
 .shop .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.shop .card-text,.shop .card-foot{padding-inline:12px}.shop .card .btn{width:100%}.shop .card-image .pill{display:none}.shop .card-image{padding:8px}
+.shop .card-text,.shop .card-foot{padding-inline:12px}.shop .card .btn,.shop .card .add{width:100%}.shop .card-image .pill{display:none}.shop .card-image{padding:8px}
 .detail-image{padding:16px}
 }
-@media(max-width:480px){.row{grid-template-columns:1fr}.hide-sm{display:none}.shop .card .btn{font-size:12px;padding:6px 8px}}
+@media(max-width:480px){.row{grid-template-columns:1fr}.hide-sm{display:none}.shop .card .btn,.shop .card .add{font-size:13px;padding:0 8px}}
 @media(max-width:768px){.map{height:280px}}
 .hero h1 em{display:block}
