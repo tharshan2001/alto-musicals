@@ -27,7 +27,7 @@ export default async function Page({ params }: Props) {
           <h1>{p.name}</h1>
           <p className="detail-price">{price(p.price)}</p>
           <StockBadge stock={p.stock} />
-          <p>{p.description}</p>
+          {p.description && <p>{p.description}</p>}
           {p.price != null && p.stock !== "out" && <Buy id={p.id} />}
           <div className="actions">
             <a className="btn" target="_blank" rel="noopener" href={whatsapp(c.whatsapp, `Hello, is the ${p.name} available?`)}>Ask on WhatsApp</a>
@@ -36,7 +36,7 @@ export default async function Page({ params }: Props) {
           <dl className="facts">
             <dt>Category</dt><dd>{p.category}</dd>
             {p.price != null && <><dt>Payment</dt><dd>Cash on delivery</dd></>}
-            <dt>Try it</dt><dd>{c.address}</dd>
+            <dt>Shop</dt><dd>{c.address}</dd>
           </dl>
         </div>
       </div>

@@ -186,3 +186,4 @@ h1,.info h1{font-size:36px;letter-spacing:-1px}h2,.visit h1{font-size:28px}
 }
 @media(max-width:480px){.row{grid-template-columns:1fr}.hide-sm{display:none}.shop .card .btn{font-size:12px;padding:6px 8px}}
 @media(max-width:768px){.map{height:280px}}
+.hero h1 em{display:block}

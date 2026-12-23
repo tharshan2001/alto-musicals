@@ -45,7 +45,7 @@ export default async function Home({ searchParams }: { searchParams: Params }) {
       <section className="band" id="instruments">
         <div className="wrap">
           <Catalog
-            head={<div><p className="eyebrow">Catalogue</p><h2>{c.catalog_title}</h2><p>{c.catalog_text}</p></div>}
+            head={<div><h2>{c.catalog_title}</h2><p>{c.catalog_text}</p></div>}
             tabs={categories().filter((k) => shown.has(k.id)).map(({ id, name }) => ({ id, name }))}
             items={products.map((p) => ({ id: p.id, category: p.category_id, card: <ProductCard p={p} /> }))}
           />
