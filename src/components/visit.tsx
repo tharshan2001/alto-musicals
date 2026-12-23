@@ -23,6 +23,8 @@ export function Visit({ c, topic, as: Heading = "h2" }: { c: Record<string, stri
           </div>
         </div>
         {!isStatic && <CallbackForm topics={services(c).map((s) => s.name)} topic={topic} />}
+        <iframe className="map" title={`Map showing ${c.address}`} loading="lazy" referrerPolicy="no-referrer-when-downgrade"
+          src={`https://maps.google.com/maps?q=${encodeURIComponent("Alto Musicals, " + c.address)}&z=17&output=embed`} />
       </div>
     </section>
   );
