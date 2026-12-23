@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 
-/** Category tabs over cards rendered on the server. */
+/** Category tabs over cards rendered on the server: one screen's worth, the rest is on /shop. */
 export function Catalog({ tabs, items, head }: {
   tabs: { id: number; name: string }[]; items: { id: number; category: number; card: React.ReactNode }[]; head: React.ReactNode;
 }) {
@@ -17,7 +17,7 @@ export function Catalog({ tabs, items, head }: {
         </div>
       </div>
       <div className="products">
-        {items.filter((i) => !tab || i.category === tab).map((i) => <div key={i.id} className="cell">{i.card}</div>)}
+        {items.filter((i) => !tab || i.category === tab).slice(0, 4).map((i) => <div key={i.id} className="cell">{i.card}</div>)}
       </div>
     </>
   );
