@@ -14,11 +14,8 @@ export function Visit({ c, topic, as: Heading = "h2" }: { c: Record<string, stri
             <p className="place-intro">{c.about_text}</p>
             <dl className="details">
               <div><dt>Address</dt><dd>{c.address}</dd></div>
-              <div>
-                <dt>Contact</dt>
-                <dd><a href={tel(c.phone)}>{c.phone}</a></dd>
-                <dd><a href={`mailto:${c.email}`}>{c.email}</a></dd>
-              </div>
+              <div><dt>Phone</dt><dd><a href={tel(c.phone)}>{c.phone}</a></dd></div>
+              <div><dt>Email</dt><dd><a href={`mailto:${c.email}`}>{c.email}</a></dd></div>
               {c.hours && <div><dt>Opening hours</dt><dd className="hours">{c.hours}</dd></div>}
             </dl>
             <div className="actions">
